@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luther, Calvin and the Counter-Reformation: a course in eight sittings | The 1582 Rheims</title>
+<meta name="description" content="What Luther kept and what he threw out, whether he was anathematised, where Calvin stood, and what the Counter-Reformation actually did. Eight sittings, with the sources.">
+<link rel="canonical" href="https://1582rheims.com/luther-calvin.html">
+<meta property="og:title" content="Luther, Calvin and the Counter-Reformation: a course in eight sittings">
+<meta property="og:description" content="A course for one reader: the rupture, the doctrine, the two Reformers and the Catholic answer — with the dates and the documents.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://1582rheims.com/luther-calvin.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EDEFEA;--paper:#F7F8F5;--ink:#1B2630;--mute:#55636E;--rule:#C9CFC8;--gold:#9A6A12;--red:#8C3A2E;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14191E;--paper:#1B2229;--ink:#E4E8EA;--mute:#9AA8B2;--rule:#34404A;--gold:#D9A441;--red:#D08A7C;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14191E;--paper:#1B2229;--ink:#E4E8EA;--mute:#9AA8B2;--rule:#34404A;--gold:#D9A441;--red:#D08A7C;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.075rem/1.7 Lora,Georgia,"Times New Roman",serif}
+.site{max-width:860px;margin:0 auto;padding:1.1rem 1.25rem;display:flex;gap:1.4rem;align-items:baseline;font:.9rem/1.4 "Instrument Sans",system-ui,sans-serif}
+.site .brand{font-family:Cinzel,serif;font-weight:700;letter-spacing:.14em;font-size:.85rem;color:var(--ink);text-decoration:none;margin-right:auto}
+.site a{color:var(--mute);text-decoration:none}
+.site a:hover{color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:1rem 1.25rem 5rem}
+h1{font-family:Cinzel,serif;font-size:clamp(1.9rem,4.4vw,2.7rem);line-height:1.15;font-weight:600;margin:.6em 0 .4em}
+h2{font-family:Cinzel,serif;font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.25;font-weight:600;color:var(--gold);margin:2.6em 0 .5em;border-top:1px solid var(--rule);padding-top:1em}
+h2:first-of-type{border-top:0;padding-top:0}
+h3{font:600 1.02rem/1.35 "Instrument Sans",system-ui,sans-serif;margin:1.6em 0 .3em}
+p{margin:0 0 1.1rem;max-width:66ch}
+.lead{font-size:1.15rem;color:var(--mute);max-width:60ch}
+.eyebrow{font-family:Cinzel,serif;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 .4rem}
+.sub{color:var(--mute);max-width:60ch;margin:0 0 1.2rem;font-size:1.08rem}
+.box{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:1.1rem 1.25rem;margin:1.4rem 0}
+.box h3{margin-top:0}
+.quote{border-left:3px solid var(--gold);background:var(--paper);padding:.9rem 1.2rem;margin:1.4rem 0;border-radius:0 8px 8px 0}
+.quote p{font-style:italic;margin:0 0 .6rem}
+.quote cite{font:.85rem/1.4 "Instrument Sans",system-ui,sans-serif;color:var(--mute);font-style:normal}
+.reflect{border:1px solid var(--rule);background:var(--paper);border-radius:10px;padding:1rem 1.2rem;margin:1.6rem 0}
+.reflect h3{margin:0 0 .5rem;color:var(--gold);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-family:Cinzel,serif}
+.reflect ol{margin:0;padding-left:1.2rem}
+.reflect li{margin:.35rem 0}
+.check{border:1px dashed var(--rule);border-radius:10px;padding:1rem 1.2rem;margin:1.4rem 0;background:transparent}
+.check h3{margin:0 0 .5rem;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-family:Cinzel,serif;color:var(--mute)}
+.check ol{margin:0 0 .6rem;padding-left:1.2rem}
+.check details{margin-top:.6rem}
+.check summary{cursor:pointer;font:.85rem/1.4 "Instrument Sans",system-ui,sans-serif;color:var(--gold)}
+.check details p{font-size:.95rem;margin:.6rem 0 0}
+table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.5;margin:1.2rem 0}
+.scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:8px}
+th{text-align:left;font-family:Cinzel,serif;font-weight:400;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);background:var(--paper);border-bottom:1px solid var(--rule);padding:.55rem .7rem}
+td{border-bottom:1px solid var(--rule);padding:.55rem .7rem;vertical-align:top}
+tr:last-child td{border-bottom:0}
+.sources{font:.85rem/1.5 "Instrument Sans",system-ui,sans-serif;color:var(--mute);border-top:1px solid var(--rule);padding-top:.8em;margin:2em 0 3em}
+.contents{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:1.1rem 1.3rem;margin:1.6rem 0 2.4rem}
+.contents ol{margin:0;padding-left:1.3rem;columns:2;column-gap:2rem}
+.contents li{margin:.3rem 0;font-size:.95rem}
+.contents a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent}
+.contents a:hover{border-bottom-color:var(--gold)}
+.tag{font:.72rem/1.4 "Instrument Sans",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.back{font:.85rem/1.5 "Instrument Sans",system-ui,sans-serif;margin:2.2em 0 0}
+.back a{color:var(--mute);text-decoration:none}
+footer{max-width:860px;margin:2rem auto 0;padding:1.6rem 1.25rem 3rem;color:var(--mute);font:.85rem/1.5 "Instrument Sans",system-ui,sans-serif;border-top:1px solid var(--rule)}
+a{color:inherit}
+@media (max-width:640px){.contents ol{columns:1}}
+@media print{
+  .site,footer,.back,.check summary{display:none!important}
+  body{background:#fff;color:#000}
+  h2{color:#000;border-top-color:#000}
+  .box,.quote,.reflect,.contents{background:#fff;border-color:#999}
+  .check{border-color:#999}
+  a{color:#000;text-decoration:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="site"><a class="brand" href="index.html">BIRTHING AWARENESS · PUBLISHING</a><a href="resources.html">Resources</a></nav>
+
+<main class="wrap">
+
+  <p class="eyebrow">A course in eight sittings</p>
+  <h1>Luther, Calvin and the Counter-Reformation</h1>
+  <p class="sub">What he kept, what he threw out, whether he was anathematised, where Calvin stood, and what the Catholic Church did about it.</p>
+
+  <div class="box">
+    <h3>How to use this</h3>
+    <p>Eight sittings, written for one reader. Each one is short enough to finish in a sitting, and each ends with questions to sit with and a few to answer for yourself. The answers are hidden behind a link, so you can think before you look.</p>
+    <p>It assumes nothing except that you can read. The dates are given because the order is the argument. Where historians disagree, it says so, and names them.</p>
+    <p class="tag">This is a course, not a verdict. Where it reaches a judgement, it says whose it is.</p>
+  </div>
+
+  <div class="contents">
+    <h3 style="margin:0 0 .6rem">Contents</h3>
+    <ol>
+      <li><a href="#s1">The Church before 1517</a></li>
+      <li><a href="#s2">Indulgences and the Ninety-Five Theses</a></li>
+      <li><a href="#s3">From Heidelberg to Worms</a></li>
+      <li><a href="#s4">Was Luther anathematised?</a></li>
+      <li><a href="#s5">What Luther kept, and what he rejected</a></li>
+      <li><a href="#s6">Zwingli, Calvin and the Reformed</a></li>
+      <li><a href="#s7">Trent and the Counter-Reformation</a></li>
+      <li><a href="#s8">The flashpoints, and how to judge them</a></li>
+      <li><a href="#timeline">Reference: the dated spine</a></li>
+      <li><a href="#who">Where historians disagree</a></li>
+      <li><a href="#questions">Eighteen questions for Father John</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ol>
+  </div>
+
+  <!-- ============ 1 ============ -->
+  <section id="s1">
+    <p class="eyebrow">Sitting one</p>
+  <h2>The Church before 1517</h2>
+    <p class="lead">Nothing about the Reformation makes sense unless you know what it was reforming. And the honest answer is not "a corrupt Church waiting to fall".</p>
+
+    <p>Start with the thing most accounts skip: late medieval Catholicism was <em>busy</em>. Churches were full, guilds paid for chapels, ordinary people left money for masses to be said for them, and the parish was the centre of social life as well as religious life. If you had walked into a parish church in England in 1500 you would not have found a dying religion. You would have found a crowded one.</p>
+
+    <p>That matters because it changes the question. The Reformation was not the inevitable collapse of a corpse. It was a rupture inside something alive, and the arguments that caused it were about God, not only about money.</p>
+
+    <h3>Reform was already happening</h3>
+    <p>There were reformers before Luther. Cardinal Cisneros reformed the Spanish Church and produced the Complutensian Polyglot Bible. The Oratory of Divine Love gathered clergy and laity in Genoa and Rome for prayer and charity. New orders appeared: the Theatines, the Capuchins. The Fifth Lateran Council (1512–1517) legislated against clerical abuses. In 1537 a commission produced the <em>Consilium de emendanda ecclesia</em> — a report to the Pope that named the abuses plainly.</p>
+
+    <p>None of that excuses what came next, and none of it was enough. But it is the difference between a Church that needed reform and a Church that could not reform.</p>
+
+    <div class="box">
+      <h3>The machinery that caused the trouble</h3>
+      <p>Three things sat under the indulgence trade, and each is a worldly fact with a theological claim attached:</p>
+      <ul style="margin:0;padding-left:1.2rem">
+        <li><strong>Building programmes.</strong> St Peter's in Rome was being rebuilt at enormous cost.</li>
+        <li><strong>Fiscal machinery.</strong> Indulgence preaching was franchised and commissioned, with money flowing to Rome and to local princes.</li>
+        <li><strong>The treasury of merits.</strong> The theology behind it: the Church holds the infinite merits of Christ and the saints, and can apply them. That is a real doctrine, not a con. The abuse sat on top of it.</li>
+      </ul>
+    </div>
+
+    <p>And one more piece, which is easy to miss: the <em>printing press</em>. By 1517 there were presses in most of the great cities of Europe. An argument that would once have stayed inside a university could now be in a hundred towns in a month. Luther did not create the Reformation on his own; the press made it public.</p>
+
+    <div class="reflect">
+      <h3>Reflect</h3>
+      <ol>
+        <li>If the Church was alive and reforming before 1517, what does that do to the story you were told about the Reformation?</li>
+        <li>Where is the difference between a doctrine that has been abused and a doctrine that is false?</li>
+      </ol>
+    </div>
+
+    <div class="check">
+      <h3>Check yourself</h3>
+      <ol>
+        <li>Name two reform movements or figures that predate Luther.</li>
+        <li>What was the treasury of merits, and why did it matter to the indulgence trade?</li>
+        <li>Why does the printing press belong in this story?</li>
+      </ol>
+      <details><summary>Show the answers</summary>
+        <p>1. Any two of: Cisneros in Spain, the Oratory of Divine Love, the Fifth Lateran Council, the Theatines, the Capuchins, the 1537 <em>Consilium</em>. 2. The Church's claim to hold and apply the infinite merits of Christ and the saints; it is the doctrine that made indulgences possible, and the abuse grew on it. 3. Because it turned a university argument into a public one, fast — the ideas spread further than the institutions could control.</p>
+      </details>
+    </div>
+
+    <p class="sources">Reading: Fifth Lateran Council (1512–17); <em>Consilium de emendanda ecclesia</em> (1537). Historians: Eamon Duffy, <em>The Stripping of the Altars</em> (1992); John Bossy, <em>Christianity in the West 1400–1700</em>.</p>
+    <p class="back"><a href="#s2">Next: Indulgences and the Ninety-Five Theses →</a></p>
+  </section>
+
+  <!-- ============ 2 ============ -->
+  <section id="s2">
+    <p class="eyebrow">Sitting two</p>
+  <h2>Indulgences and the Ninety-Five Theses</h2>
+    <p class="lead">It began as an argument about a fundraising scheme. Within three years it was an argument about who has authority to say what the Gospel is.</p>
+
+    <p>The indulgence, in Catholic teaching, is the remission before God of the temporal punishment due to sins already forgiven. It is not the forgiveness of sin; that comes in confession. It deals with what remains: the damage, the debt of punishment, the time in purgatory. That is the doctrine. It is worth knowing it precisely, because the abuse was not the doctrine.</p>
+
+    <p>The abuse was the <em>sale</em> — and the pitch. Johann Tetzel, a Dominican preacher commissioned to raise money, is remembered for a rhyme about a soul flying out of purgatory as soon as the coin hit the box. Whether he said those exact words is disputed. What is not disputed is that the campaign sounded like a transaction, and that people heard it as one.</p>
+
+    <h3>31 October 1517</h3>
+    <p>Luther wrote ninety-five propositions for an academic disputation on the power of indulgences, and sent them to Albrecht of Brandenburg, Archbishop of Mainz, on 31 October 1517. Albrecht had borrowed heavily from the Fugger bank to pay for his multiple sees; part of the indulgence money was going to service that debt. So there were two arguments in one letter: a theological one about what an indulgence can and cannot do, and a practical one about where the money was going.</p>
+
+    <div class="quote">
+      <p>The ninety-five theses are not a manifesto. They are a set of debating points, most of which a loyal Catholic could have accepted — and several of which were about the abuse rather than the doctrine.</p>
+      <cite>How to read the document</cite>
+    </div>
+
+    <p>What made them explosive was not their content but their circulation. They were printed, translated, and spread across Germany within weeks. Luther found himself the centre of an argument he had not planned to have.</p>
+
+    <div class="box">
+      <h3>The famous door</h3>
+      <p>The story that Luther nailed the theses to the castle church door at Wittenberg is a tradition, not a contemporary record. The first account of it comes from Melanchthon, writing after Luther's death. A door-posting was a normal way to announce a disputation, so it may well have happened — but the evidence is late, and historians from Erwin Iserloh (1961) onwards have argued about it. Say "he published them"; the nailing is a story.</p>
+    </div>
+
+    <div class="reflect">
+      <h3>Reflect</h3>
+      <ol>
+        <li>What is the difference between an indulgence and the forgiveness of sin, in Catholic teaching?</li>
+        <li>If the abuse was real and the doctrine was not false, what was Luther actually right about — and what was he wrong about?</li>
+      </ol>
+    </div>
+
+    <div class="check">
+      <h3>Check yourself</h3>
+      <ol>
+        <li>What does an indulgence remit, and what does it not remit?</li>
+        <li>Who was Tetzel, and why does his name keep appearing?</li>
+        <li>What is the evidence for the door-posting, and why is it contested?</li>
+      </ol>
+      <details><summary>Show the answers</summary>
+        <p>1. It remits temporal punishment due to sin already forgiven; it does not forgive the sin itself. 2. A Dominican preacher commissioned to raise money by preaching indulgences; his campaign is the abuse Luther attacked. 3. Melanchthon, writing after Luther's death; no contemporary record. A disputation would normally be announced on a door, so it is plausible but not documented.</p>
+      </details>
+    </div>
+
+    <p class="sources">Reading: the Ninety-Five Theses (1517); Denzinger 757–780 on indulgences. Historians: Erwin Iserloh on the theses' posting; Bernd Moeller on the printing.</p>
+    <p class="back"><a href="#s3">Next: From Heidelberg to Worms →</a></p>
+  </section>
+
+  <!-- ============ 3 ============ -->
+  <section id="s3">
+    <p class="eyebrow">Sitting three</p>
+  <h2>From Heidelberg to Worms</h2>
+    <p class="lead">Four years, eight moves. The rupture was a sequence, not a moment — and each move narrowed the room.</p>
+
+    <div class="scroll">
+      <table>
+        <tr><th>Date</th><th>What happened</th><th>Why it mattered</th></tr>
+        <tr><td>26 April 1518</td><td>Heidelberg Disputation</td><td>Luther sets a theology of the cross against a theology of glory. Bucer is won over.</td></tr>
+        <tr><td>12–14 October 1518</td><td>Interview with Cardinal Cajetan at Augsburg</td><td>Cajetan demands he recant on the treasury of merits; Luther refuses and leaves by night.</td></tr>
+        <tr><td>July 1519</td><td>Leipzig Debate with Johann Eck</td><td>Eck forces him to say it: a council (Constance) can err. The question becomes authority.</td></tr>
+        <tr><td>1520</td><td>Three treatises — <em>To the Christian Nobility</em>, <em>On the Babylonian Captivity</em>, <em>On Christian Liberty</em></td><td>The positive programme: priesthood of all believers, two sacraments, freedom of the Christian.</td></tr>
+        <tr><td>15 June 1520</td><td><em>Exsurge Domine</em></td><td>Leo X condemns 41 propositions and gives 60 days to recant.</td></tr>
+        <tr><td>10 December 1520</td><td>Luther burns the bull and the canon law</td><td>The point of no return, made in public.</td></tr>
+        <tr><td>3 January 1521</td><td><em>Decet Romanum Pontificem</em></td><td>Excommunication, with anathema.</td></tr>
+        <tr><td>April 1521</td><td>Diet of Worms</td><td>"Here I stand" is a later report; what is recorded is that he refused to recant unless convinced from Scripture or plain reason.</td></tr>
+        <tr><td>May 1521</td><td>Edict of Worms</td><td>The Empire declares him an outlaw. He is hidden at the Wartburg and translates the New Testament into German.</td></tr>
+      </table>
+    </div>
+
+    <p>Watch the shape of it. In 1517 he is arguing about indulgences. By 1519 he is arguing about whether a council can err. By 1520 he is arguing about the sacraments and the papacy. The questions got bigger because each answer made the next one unavoidable.</p>
+
+    <div class="reflect">
+      <h3>Reflect</h3>
+      <ol>
+        <li>Which of those eight moves do you think was the decisive one?</li>
+        <li>If a man is right about an abuse and wrong about the remedy, what is the Church to do with him?</li>
+      </ol>
+    </div>
+
+    <div class="check">
+      <h3>Check yourself</h3>
+      <ol>
+        <li>What did Eck get Luther to admit at Leipzig, and why did it matter?</li>
+        <li>What did Luther do on 10 December 1520?</li>
+        <li>What is the Edict of Worms, and what did it make him?</li>
+      </ol>
+      <details><summary>Show the answers</summary>
+        <p>1. That a general council — he named Constance — can err. It moved the argument from indulgences to authority. 2. Burned the papal bull and the books of canon law, publicly. 3. The imperial decree of May 1521 declaring him an outlaw; it put him outside the law of the Empire.</p>
+      </details>
+    </div>
+
+    <p class="sources">Reading: <em>Exsurge Domine</em> (Dz 741–781); the Edict of Worms. Luther: <em>To the Christian Nobility</em>, <em>On the Babylonian Captivity</em> (both 1520).</p>
+    <p class="back"><a href="#s4">Next: Was Luther anathematised? →</a></p>
+  </section>
+
+  <!-- ============ 4 ============ -->
+  <section id="s4">
+    <p class="eyebrow">Sitting four</p>
+  <h2>Was Luther anathematised?</h2>
+    <p class="lead">Yes — and the word is doing precise work. Two documents, and they do different things.</p>
+
+    <p>The first is <strong><em>Exsurge Domine</em></strong>, the bull of 15 June 1520. It condemns forty-one propositions drawn from Luther's writings, and it uses a graded formula: some are "heretical", some "scandalous", some "false", some "offensive to pious ears". It gives him sixty days to recant. So the bull condemns <em>propositions</em>, not the man.</p>
+
+    <p>The second is <strong><em>Decet Romanum Pontificem</em></strong>, of 3 January 1521. When he refused, this decree names him and pronounces against him "the sentences of excommunication, of anathema, of our perpetual condemnation and interdict". So the decree excommunicates <em>the man</em>.</p>
+
+    <div class="box">
+      <h3>What "anathema" means here</h3>
+      <p>Anathema is not a curse in the sense of a spell. It is the severest form of exclusion: cut off from the communion of the Church, from the sacraments, and from the Church's prayer. It is meant to be <em>medicinal</em> — a penalty aimed at repentance, applied to a living person.</p>
+      <p>Which is why the question of what it means today is a real one, and not a rhetorical one.</p>
+    </div>
+
+    <p>Then there is a third layer, which people often confuse with the second. When the Council of Trent pronounces <em>anathema sit</em>, it is condemning <strong>doctrines</strong>, not naming Luther. Trent's canons are formulas: "If anyone says X, let him be anathema." They do not say "Luther is anathema".</p>
+
+    <p>And today? Rome has never issued a formal decree rescinding <em>Decet Romanum</em>. But excommunication is a penalty on a living person, and Luther died in 1546; no Catholic authority treats him as a current object of censure. The ecumenical landmarks are worth knowing: the <strong>Joint Declaration on the Doctrine of Justification</strong> in 1999, which declared a "consensus in basic truths" between Lutherans and Catholics on justification, and Pope Francis's participation in the <strong>joint commemoration at Lund in 2016</strong>. Neither rehabilitates him. Both change the tone of the conversation from condemnation to a shared examination of what went wrong.</p>
+
+    <div class="reflect">
+      <h3>Reflect</h3>
+      <ol>
+        <li>What is the difference between condemning a proposition and excommunicating a person?</li>
+        <li>If a penalty is medicinal in purpose, what happens to it when the patient dies?</li>
+      </ol>
+    </div>
+
+    <div class="check">
+      <h3>Check yourself</h3>
+      <ol>
+        <li>How many propositions did <em>Exsurge Domine</em> condemn, and how did it grade them?</li>
+        <li>Which document excommunicated Luther, and when?</li>
+        <li>What does Trent's <em>anathema sit</em> condemn?</li>
+      </ol>
+      <details><summary>Show the answers</summary>
+        <p>1. Forty-one, graded as heretical, scandalous, false, or offensive to pious ears. 2. <em>Decet Romanum Pontificem</em>, 3 January 1521. 3. Doctrines — propositions, in the form "if anyone says X, let him be anathema" — not persons.</p>
+      </details>
+    </div>
+
+    <p class="sources">Reading: <em>Exsurge Domine</em> (Dz 741–781); <em>Decet Romanum Pontificem</em> (1521); Trent, Session 6 (Dz 792a–843). 1999 Joint Declaration on the Doctrine of Justification.</p>
+    <p class="back"><a href="#s5">Next: What Luther kept, and what he rejected →</a></p>
+  </section>
+
+  <!-- ============ 5 ============ -->
+  <section id="s5">
+    <p class="eyebrow">Sitting five</p>
+  <h2>What Luther kept, and what he rejected</h2>
+    <p class="lead">The surprise is how much he kept. The other surprise is how much of what people call "Lutheran" is not Luther.</p>
+
+    <div class="scroll">
+      <table>
+        <tr><th>Doctrine or practice</th><th>Luther</th><th>His ground</th></tr>
+        <tr><td>Trinity and the two natures of Christ</td><td><strong>Kept</strong></td><td>Scripture and the first four councils.</td></tr>
+        <tr><td>The creeds</td><td><strong>Kept</strong></td><td>Used directly in the catechisms and the liturgy.</td></tr>
+        <tr><td>The Virgin Birth, <em>Theotokos</em>, perpetual virginity</td><td><strong>Kept</strong></td><td>Tradition and Scripture; Mary as the model of grace.</td></tr>
+        <tr><td>Infant baptism</td><td><strong>Kept</strong>, fiercely</td><td>God's act and promise, not the child's faith.</td></tr>
+        <tr><td>Real presence in the Supper</td><td><strong>Kept</strong></td><td>"This is my body" read literally; "in, with and under".</td></tr>
+        <tr><td>Transubstantiation</td><td><strong>Rejected</strong> as a binding dogma</td><td>An unnecessary Aristotelian explanation, not the thing itself.</td></tr>
+        <tr><td>Private confession and absolution</td><td><strong>Kept</strong>, warmly</td><td>A personal application of the Gospel promise.</td></tr>
+        <tr><td>The number of sacraments</td><td><strong>Reduced to two</strong> (baptism, Supper)</td><td>Only what has an explicit dominical command and a physical element.</td></tr>
+        <tr><td>Confirmation, anointing, orders, marriage</td><td><strong>Rejected</strong> as sacraments in the strict sense</td><td>Marriage is honoured as a holy estate, not a sacrament; ordination retained as a rite.</td></tr>
+        <tr><td>Liturgy, vestments, music, images</td><td><strong>Reformed, not abolished</strong></td><td>What Scripture does not forbid may be kept.</td></tr>
+        <tr><td>The Mass as a sacrifice</td><td><strong>Rejected</strong></td><td>The Mass is God's gift to us, never our offering to God.</td></tr>
+        <tr><td>Indulgences and purgatory</td><td><strong>Rejected</strong></td><td>No treasury of merits; purgatory lacks scriptural proof.</td></tr>
+        <tr><td>Papal primacy</td><td><strong>Rejected</strong></td><td>No divine right; the institutional papacy called the Antichrist.</td></tr>
+        <tr><td>Monastic vows and compulsory celibacy</td><td><strong>Rejected</strong></td><td>They undermine baptismal grace and faith alone. He married in 1525.</td></tr>
+        <tr><td>Invocation of the saints</td><td><strong>Rejected</strong>; honour kept</td><td>Saints are examples, not mediators; Christ alone mediates.</td></tr>
+        <tr><td>Scripture and tradition</td><td><strong>Scripture alone</strong></td><td>Scripture is the ruling norm; fathers and councils are subordinate.</td></tr>
+        <tr><td>The canon</td><td><strong>Reorganised</strong></td><td>The deuterocanon set apart as "Apocrypha, useful and good to read"; Hebrews, James, Jude and Revelation moved to the end.</td></tr>
+      </table>
+    </div>
+
+    <h3>And the difference between Luther and "Lutheranism"</h3>
+    <p>Luther's own writings are not the same thing as the confession his churches settled on. The <em>Augsburg Confession</em> (1530) was written by Melanchthon, in a conciliatory tone. After Luther died in 1546 and the Lutherans lost the Schmalkaldic War, the movement tore itself apart in arguments with names like Antinomian, Osiandrian and Synergist — and those were settled by the <em>Formula of Concord</em> (1577), collected in the <em>Book of Concord</em> (1580).</p>
+
+    <p>Two examples of the gap. The <em>Formula</em> softened Luther's double predestination into single predestination to life. And Luther's vicious late tract against the Jews (1543) was excluded from the Book of Concord and has been repudiated by modern Lutheran bodies. So "Luther said" and "Lutherans teach" are two different sentences, and it is a historical error to run them together.</p>
+
+    <div class="reflect">
+      <h3>Reflect</h3>
+      <ol>
+        <li>Which of the things he kept surprises you most?</li>
+        <li>If he kept so much, what exactly was the Reformation <em>for</em>?</li>
+      </ol>
+    </div>
+
+    <div class="check">
+      <h3>Check yourself</h3>
+      <ol>
+        <li>Which two sacraments did Luther keep, and on what principle?</li>
+        <li>What did he do with transubstantiation, and what did he put in its place?</li>
+        <li>Why is it wrong to say "Luther taught" when you mean "Lutheranism teaches"?</li>
+      </ol>
+      <details><summary>Show the answers</summary>
+        <p>1. Baptism and the Lord's Supper — the principle being an explicit command of Christ and a physical element. 2. Rejected it as a binding philosophical explanation; taught sacramental union, Christ present "in, with and under" the elements. 3. Because the confessional documents of 1530–1580 were written by others (chiefly Melanchthon), settled disputes Luther never resolved, and in places softened or excluded what he had said.</p>
+      </details>
+    </div>
+
+    <p class="sources">Reading: <em>On the Babylonian Captivity</em> (1520); the Small Catechism; Augsburg Confession (1530); <em>Formula of Concord</em> (1577). Compare Trent, Sessions 6, 13, 14, 22, 23.</p>
+    <p class="back"><a href="#s6">Next: Zwingli, Calvin and the Reformed →</a></p>
+  </section>
+
+  <!-- ============ 6 ============ -->
+  <section id="s6">
+    <p class="eyebrow">Sitting six</p>
+  <h2>Zwingli, Calvin and the Reformed</h2>
+    <p class="lead">Were Luther and Calvin contemporaries? Yes — twenty-six years apart, never met, and not on the same side of the Supper.</p>
+
+    <p>Calvin was born in 1509, Luther in 1483. Calvin was twenty-six when Luther died in 1546. So they overlap, but they belong to different generations: Luther is the first generation, Calvin the second. <strong>They never met.</strong> Their contact went through Melanchthon and Bucer. Luther is reported, through Bucer, to have praised Calvin's reply to Cardinal Sadoleto in 1539 — a report, not a certainty.</p>
+
+    <h3>The split that mattered: the Supper</h3>
+    <p>In October 1529, at Marburg, Luther met Zwingli to try to unite the German and Swiss reformations. They agreed on fourteen points and broke on the fifteenth: the presence of Christ in the Supper. Luther insisted on "This is my body"; Zwingli read it as a memorial. Luther refused his hand.</p>
+
+    <p>Calvin tried to find a middle way. Against Zwingli, he taught that the faithful truly receive Christ's body and blood — but by the Holy Spirit, who lifts them to heaven where Christ's body is. Against Luther, he denied that the elements contain Christ locally. Only believers receive him; the wicked receive bread. This is why the Lutheran and Reformed churches remained separate, and why the <em>Consensus Tigurinus</em> (1549) was seen by some Lutherans as a betrayal.</p>
+
+    <div class="box">
+      <h3>The five splits</h3>
+      <p>Luther and Calvin agreed on justification by faith, on Scripture's authority, on two sacraments, and on rejecting the papacy, purgatory, monastic vows and the sacrificial Mass. They differed on:</p>
+      <ol style="margin:0;padding-left:1.2rem">
+        <li><strong>The Supper</strong> — sacramental union against spiritual presence.</li>
+        <li><strong>Christology</strong> — Luther's ubiquity of Christ's humanity; Calvin's insistence that the eternal Word is not confined to the finite flesh (<em>extra Calvinisticum</em>).</li>
+        <li><strong>Predestination</strong> — Calvin's double predestination against the Lutheran single predestination to life.</li>
+        <li><strong>Church government</strong> — Luther's willingness to let princes act as emergency bishops; Calvin's presbyterian order and discipline.</li>
+        <li><strong>Worship</strong> — Luther keeping what Scripture does not forbid; Calvin allowing only what Scripture commands.</li>
+      </ol>
+    </div>
+
+    <p>And then there is the word "Protestant", which hides more than it shows. Lutherans, Reformed, Anabaptists and Anglicans differed on the sacraments, on baptism, on church order, and on the magistrate — and some of them persecuted and executed each other. The label is political: it comes from the Protestation at Speyer in 1529.</p>
+
+    <div class="reflect">
+      <h3>Reflect</h3>
+      <ol>
+        <li>Was Calvin a disciple of Luther, a rival, or something else?</li>
+        <li>If the Reformers could not agree with each other about the Supper, what does that say about "Scripture alone" as a principle of unity?</li>
+      </ol>
+    </div>
+
+    <div class="check">
+      <h3>Check yourself</h3>
+      <ol>
+        <li>What happened at Marburg in 1529?</li>
+        <li>How did Calvin explain Christ's presence in the Supper?</li>
+        <li>Name three of the five splits between Luther and Calvin.</li>
+      </ol>
+      <details><summary>Show the answers</summary>
+        <p>1. Luther and Zwingli met to unite their reformations, agreed on fourteen points and broke on the fifteenth — the presence of Christ in the Supper. Luther refused his hand. 2. A true partaking of Christ's body and blood by the Holy Spirit, who raises the believer to heaven; the elements do not contain Christ locally, and only believers receive him. 3. Any three of: the Supper, Christology, predestination, church government, worship.</p>
+      </details>
+    </div>
+
+    <p class="sources">Reading: Calvin, <em>Institutes</em> IV.17 (the Supper) and III.21 (predestination); the Marburg Colloquy (1529); <em>Consensus Tigurinus</em> (1549); <em>Formula of Concord</em> XI.</p>
+    <p class="back"><a href="#s7">Next: Trent and the Counter-Reformation →</a></p>
+  </section>
+
+  <!-- ============ 7 ============ -->
+  <section id="s7">
+    <p class="eyebrow">Sitting seven</p>
+  <h2>Trent and the Counter-Reformation</h2>
+    <p class="lead">The Catholic answer took eighteen years to meet, and it did two things at once: it defined the doctrine, and it reformed the machinery.</p>
+
+    <p>The Council of Trent met in three periods — 1545–47 under Paul III, 1551–52 under Julius III, and 1562–63 under Pius IV — across twenty-five sessions, in a city chosen because it was imperial and Italian at once. It was delayed for decades by war between Charles V and Francis I, and by papal fear of conciliarism.</p>
+
+    <div class="scroll">
+      <table>
+        <tr><th>Session</th><th>Date</th><th>What it defined</th></tr>
+        <tr><td>4</td><td>8 April 1546</td><td>Scripture and tradition; the canon; the Vulgate as authentic.</td></tr>
+        <tr><td>5</td><td>17 June 1546</td><td>Original sin.</td></tr>
+        <tr><td>6</td><td>13 January 1547</td><td><strong>Justification</strong> — the masterpiece: 16 chapters, 33 canons.</td></tr>
+        <tr><td>7</td><td>3 March 1547</td><td>The seven sacraments in general; baptism; confirmation.</td></tr>
+        <tr><td>13</td><td>11 October 1551</td><td>The Eucharist — truly, really and substantially present; transubstantiation.</td></tr>
+        <tr><td>14</td><td>25 November 1551</td><td>Penance and extreme unction.</td></tr>
+        <tr><td>21</td><td>16 July 1562</td><td>Communion under one kind; the professional indulgence-preachers abolished.</td></tr>
+        <tr><td>22</td><td>17 September 1562</td><td>The Mass as a true propitiatory sacrifice.</td></tr>
+        <tr><td>23</td><td>15 July 1563</td><td>Holy Orders; and the decree ordering a <strong>seminary in every diocese</strong>.</td></tr>
+        <tr><td>24</td><td>11 November 1563</td><td>Matrimony; the decree <em>Tametsi</em> against clandestine marriages.</td></tr>
+        <tr><td>25</td><td>3–4 December 1563</td><td>Purgatory, saints, relics, images, indulgences.</td></tr>
+      </table>
+    </div>
+
+    <p>Notice what the seminary decree did. The single most transformative thing Trent did was not a doctrine; it was to require every diocese to train its own priests. That is a reform of the machinery, and it changed the Church for centuries.</p>
+
+    <h3>Who led it, and what else was happening</h3>
+    <ul style="max-width:66ch">
+      <li><strong>The Jesuits.</strong> Ignatius of Loyola and six companions at Montmartre in 1534; approved by Paul III in 1540. Schools, missions, confessors, and the <em>Spiritual Exercises</em>.</li>
+      <li><strong>Reforming bishops.</strong> Charles Borromeo in Milan is the model: resident, preaching, visiting, insisting on the seminary.</li>
+      <li><strong>The popes.</strong> Pius V standardised the Roman Catechism (1566), Breviary (1568) and Missal (1570).</li>
+      <li><strong>The coercive instruments.</strong> The Roman Inquisition (1542) and the Index of Forbidden Books (1559).</li>
+      <li><strong>The reformers of religious life.</strong> Teresa of Ávila and John of the Cross from 1562; Philip Neri's Oratory from 1575.</li>
+    </ul>
+
+    <p>And the honest point about the name. "Counter-Reformation" is a later label, and it makes the whole thing sound like a reaction. Historians argue about it. <strong>Hubert Jedin</strong> distinguished an indigenous Catholic reform that predated Luther from a defensive counter-reformation that answered him, with Trent uniting the two. <strong>John O'Malley</strong> argued that the label reduces Catholicism to its response, and preferred "Early Modern Catholicism". Both are describing the same events; they disagree about which is the main story.</p>
+
+    <div class="reflect">
+      <h3>Reflect</h3>
+      <ol>
+        <li>Which mattered more — Trent's doctrines or its seminaries?</li>
+        <li>If you were naming this period, would you call it a counter-reformation or a renewal? What does each name leave out?</li>
+      </ol>
+    </div>
+
+    <div class="check">
+      <h3>Check yourself</h3>
+      <ol>
+        <li>In which three periods did Trent meet, and under which popes?</li>
+        <li>What did Session 6 define, and why is it called the masterpiece?</li>
+        <li>What is the argument between Jedin and O'Malley about?</li>
+      </ol>
+      <details><summary>Show the answers</summary>
+        <p>1. 1545–47 under Paul III; 1551–52 under Julius III; 1562–63 under Pius IV. 2. Justification — 16 chapters and 33 canons, rejecting both Pelagian self-salvation and a bare <em>sola fide</em>, and defining justification as renewal as well as pardon. 3. Whether "Counter-Reformation" (reaction) or "Catholic reform / Early Modern Catholicism" (renewal, much of it predating Luther) is the truer name for the period.</p>
+      </details>
+    </div>
+
+    <p class="sources">Reading: Trent, Sessions 4–7, 13–14, 21–25 (Dz 783–993 in the Deferrari numbering). Historians: Hubert Jedin, <em>A History of the Council of Trent</em>; John W. O'Malley, <em>Trent and All That</em> (2000).</p>
+    <p class="back"><a href="#s8">Next: The flashpoints →</a></p>
+  </section>
+
+  <!-- ============ 8 ============ -->
+  <section id="s8">
+    <p class="eyebrow">Sitting eight</p>
+  <h2>The flashpoints, and how to judge them</h2>
+    <p class="lead">Eight arguments, each stated as fairly as it can be on both sides — because a case you cannot state is a case you cannot answer.</p>
+
+    <p>This is the sitting to come back to. For each issue: what the Reformers said, what Rome said, and the question that actually decides it.</p>
+
+    <div class="box">
+      <h3>1. Justification</h3>
+      <p><strong>The Reformers.</strong> God declares the sinner righteous on account of Christ, received by faith. If righteousness were our own renewal, assurance would be impossible.</p>
+      <p><strong>Rome.</strong> Justification is real renewal as well as pardon: faith working through love (Gal 5:6), judgement according to works (Rom 2:6; Jas 2:24). Grace is the cause throughout; cooperation is itself grace.</p>
+      <p class="tag">Test it: is "righteous" a verdict, a transformation, or both? Does the 1999 Joint Declaration show a real agreement, or blur a real difference?</p>
+    </div>
+
+    <div class="box">
+      <h3>2. Scripture and tradition</h3>
+      <p><strong>The Reformers.</strong> Scripture is the final norm; councils have contradicted each other; Scripture is sufficient for salvation (2 Tim 3:15–17).</p>
+      <p><strong>Rome.</strong> Scripture points beyond itself: Paul commends oral tradition (2 Thess 2:15); the canon itself was settled by the Church; private interpretation fragments.</p>
+      <p class="tag">Test it: who decides which tradition is apostolic, and how? Did Trent teach one source or two?</p>
+    </div>
+
+    <div class="box">
+      <h3>3. The Eucharistic presence</h3>
+      <p><strong>The Reformers.</strong> Luther: "This is my body" means what it says, so Christ is present "in, with and under", though not by transubstantiation. Calvin: truly, by the Spirit. Zwingli: a memorial.</p>
+      <p><strong>Rome.</strong> Trent, Session 13: truly, really and substantially; the change is fittingly called transubstantiation.</p>
+      <p class="tag">Test it: the dispute is not whether Christ is present, but how — mode, duration, and cause.</p>
+    </div>
+
+    <div class="box">
+      <h3>4. The Mass as sacrifice</h3>
+      <p><strong>The Reformers.</strong> The Mass is God's gift to us, not our offering to God; to call it a sacrifice repeats Calvary.</p>
+      <p><strong>Rome.</strong> Trent, Session 22: a true and proper propitiatory sacrifice that re-presents, and does not repeat, the one sacrifice of the Cross.</p>
+      <p class="tag">Test it: what is the difference between repeating and re-presenting?</p>
+    </div>
+
+    <div class="box">
+      <h3>5. The papacy</h3>
+      <p><strong>The Reformers.</strong> No divine right of jurisdiction; the institutional papacy as the Antichrist (Smalcald Articles).</p>
+      <p><strong>Rome.</strong> The primacy is of divine institution, and the Church is the pillar and ground of the truth (1 Tim 3:15).</p>
+      <p class="tag">Test it: is the question historical (did Peter have it?) or theological (what is the Church for?).</p>
+    </div>
+
+    <div class="box">
+      <h3>6. Purgatory and indulgences</h3>
+      <p><strong>The Reformers.</strong> No treasury of merits, no papal jurisdiction over the dead; purgatory lacks scriptural proof.</p>
+      <p><strong>Rome.</strong> Purgatory is a purification for those who die in grace; indulgences remit temporal punishment, never sin.</p>
+      <p class="tag">Test it: is the abuse of indulgences evidence against the doctrine?</p>
+    </div>
+
+    <div class="box">
+      <h3>7. Saints, Mary and images</h3>
+      <p><strong>The Reformers.</strong> Saints are examples, not mediators; images are at best pedagogical, at worst idolatrous.</p>
+      <p><strong>Rome.</strong> The saints intercede; images are honoured, not worshipped; veneration is distinguished from latria.</p>
+      <p class="tag">Test it: what exactly is being asked of a saint — and is that worship?</p>
+    </div>
+
+    <div class="box">
+      <h3>8. Predestination and free will</h3>
+      <p><strong>The Reformers.</strong> Unconditional election; Calvin adds reprobation.</p>
+      <p><strong>Rome.</strong> Trent rejects predestination to evil (Session 6, canon 6), and affirms cooperation with grace.</p>
+      <p class="tag">Test it: can election be unconditional without making God the author of sin?</p>
+    </div>
+
+    <div class="reflect">
+      <h3>Reflect</h3>
+      <ol>
+        <li>Which of the eight could be settled by history, and which cannot?</li>
+        <li>Which one, if you were wrong about it, would matter most?</li>
+      </ol>
+    </div>
+
+    <div class="check">
+      <h3>Check yourself</h3>
+      <ol>
+        <li>Which two of the eight are disputes about the same fact, differently described?</li>
+        <li>Which of the eight is a dispute about authority rather than about God?</li>
+        <li>Name the two sacraments Luther kept, and the two doctrines of the Supper he and Rome both affirm.</li>
+      </ol>
+      <details><summary>Show the answers</summary>
+        <p>1. The Eucharistic presence and the Mass as sacrifice — both hinge on what happens at the altar, described in different metaphysics. 2. The papacy (and, behind it, Scripture and tradition). 3. Baptism and the Supper; and both Luther and Rome affirm a real, bodily presence — the dispute is the mode.</p>
+      </details>
+    </div>
+
+    <p class="sources">Reading: Trent, Sessions 6, 13, 14, 22, 23, 25; the Augsburg Confession; the Smalcald Articles; Calvin's <em>Institutes</em> III and IV.</p>
+    <p class="back"><a href="#timeline">Next: the dated spine →</a></p>
+  </section>
+
+  <!-- ============ TIMELINE ============ -->
+  <section id="timeline">
+    <p class="eyebrow">Reference</p>
+  <h2>The dated spine, 1483–1648</h2>
+    <p class="lead">The order is the argument. Read down it once; then use it to hang the rest on.</p>
+
+    <div class="scroll">
+      <table>
+        <tr><th>Date</th><th>Event</th></tr>
+        <tr><td>10 Nov 1483</td><td>Luther born at Eisleben.</td></tr>
+        <tr><td>1505</td><td>Thunderstorm vow; enters the Augustinians at Erfurt.</td></tr>
+        <tr><td>18–19 Oct 1512</td><td>Doctor of Theology at Wittenberg.</td></tr>
+        <tr><td>10 Jul 1509</td><td>Calvin born at Noyon.</td></tr>
+        <tr><td>1512–1517</td><td>Fifth Lateran Council.</td></tr>
+        <tr><td>31 Oct 1517</td><td>Ninety-Five Theses sent to Albrecht of Mainz.</td></tr>
+        <tr><td>26 Apr 1518</td><td>Heidelberg Disputation.</td></tr>
+        <tr><td>Oct 1518</td><td>Interview with Cajetan at Augsburg.</td></tr>
+        <tr><td>Jul 1519</td><td>Leipzig Debate with Eck.</td></tr>
+        <tr><td>15 Jun 1520</td><td><em>Exsurge Domine</em>.</td></tr>
+        <tr><td>10 Dec 1520</td><td>Luther burns the bull.</td></tr>
+        <tr><td>3 Jan 1521</td><td><em>Decet Romanum Pontificem</em>.</td></tr>
+        <tr><td>Apr–May 1521</td><td>Diet and Edict of Worms.</td></tr>
+        <tr><td>1522</td><td>German New Testament.</td></tr>
+        <tr><td>1525</td><td>Marries Katharina von Bora.</td></tr>
+        <tr><td>Oct 1529</td><td>Marburg Colloquy — the Supper split.</td></tr>
+        <tr><td>1530</td><td>Augsburg Confession.</td></tr>
+        <tr><td>1534</td><td>Act of Supremacy; the English schism.</td></tr>
+        <tr><td>1536–1559</td><td>Calvin's <em>Institutes</em>.</td></tr>
+        <tr><td>27 Sep 1540</td><td>Jesuits approved.</td></tr>
+        <tr><td>1542</td><td>Roman Inquisition.</td></tr>
+        <tr><td>18 Feb 1546</td><td>Luther dies.</td></tr>
+        <tr><td>1545–1563</td><td>Council of Trent.</td></tr>
+        <tr><td>1553</td><td>Servetus burned at Geneva.</td></tr>
+        <tr><td>1555</td><td>Peace of Augsburg.</td></tr>
+        <tr><td>1559</td><td>Index of Forbidden Books; Calvin dies 1564.</td></tr>
+        <tr><td>1568 / 1570</td><td>Tridentine Breviary and Missal.</td></tr>
+        <tr><td>1577 / 1580</td><td>Formula of Concord; Book of Concord.</td></tr>
+        <tr><td>1618–1648</td><td>Thirty Years' War; Peace of Westphalia.</td></tr>
+      </table>
+    </div>
+    <p class="back"><a href="#who">Next: where historians disagree →</a></p>
+  </section>
+
+  <!-- ============ HISTORIANS ============ -->
+  <section id="who">
+    <p class="eyebrow">Reference</p>
+  <h2>Where historians disagree</h2>
+    <p class="lead">Six arguments you will meet in any serious reading. Naming them is half the work of not being fooled.</p>
+
+    <h3>Was late medieval religion dying or thriving?</h3>
+    <p>The older story says decaying and ripe for collapse. Revisionists — Moeller, Ozment, Bossy, and above all Eamon Duffy in <em>The Stripping of the Altars</em> — say it was vital, communal and pastorally satisfying, and that the Reformation was an imposed rupture. Read Duffy before you decide.</p>
+
+    <h3>Were the theses nailed to the door?</h3>
+    <p>Iserloh (1961) argued the story is a post-1546 invention of Melanchthon's. Others point to university statutes and a 1544 marginal note. The safer sentence is "he published them".</p>
+
+    <h3>When did Luther's breakthrough happen?</h3>
+    <p>Early dating (1514–15: Holl, Bornkamm) against late (1518–19: Bizer, Aland, Lohse), with Oberman and McGrath arguing for a slow development. It matters, because it decides whether the theses were a Catholic's complaint or a Protestant's first shot.</p>
+
+    <h3>Counter-Reformation, Catholic reform, or Early Modern Catholicism?</h3>
+    <p>Jedin's two movements, O'Malley's single broader category. The argument is about which is the main story: the reaction, or the renewal that was already running.</p>
+
+    <h3>Scripture and tradition at Trent</h3>
+    <p>An early draft said revelation is contained "partly in written books, partly in unwritten traditions" — <em>partim… partim</em>. The final text says "in written books <em>and</em> unwritten traditions". Geiselmann read that change as a rejection of a two-source theory; Congar, Tavard and Jedin read it as continuity. It is a dispute about a single Latin word, and it is not small.</p>
+
+    <h3>Did Calvinism cause capitalism?</h3>
+    <p>Weber said predestinarian anxiety drove worldly asceticism and economic success. Most economic historians now reject a simple causal link — capitalism flourished in Catholic Italy and Antwerp too, and Calvin regulated interest and denounced avarice.</p>
+
+    <p class="back"><a href="#questions">Next: the questions for Father John →</a></p>
+  </section>
+
+  <!-- ============ QUESTIONS ============ -->
+  <section id="questions">
+    <p class="eyebrow">For a conversation</p>
+  <h2>Eighteen questions for Father John</h2>
+    <p class="lead">Sharp, specific, and answerable in a room. Take three, not eighteen.</p>
+
+    <ol style="max-width:66ch">
+      <li><em>Exsurge Domine</em> condemned forty-one propositions <em>in globo</em> as "respectively heretical, or scandalous, or false, or offensive to pious ears". Which of them would the Church today agree are <em>not</em> heretical — and how does a theological censure tell heresy from imprudence?</li>
+      <li>Excommunication is a medicinal penalty on a living person. Does it cease at death — and is there any canonical sense in which Luther remains excommunicated?</li>
+      <li>Trent's canon 9 on justification condemns anyone who says the sinner is justified by faith alone "so as to understand that nothing else is required to cooperate". Did Luther hold the position condemned, or was Trent answering a radicalised version?</li>
+      <li>Imputed or infused righteousness: two incompatible metaphysics of grace, or two descriptions of one event?</li>
+      <li>What changed between 1547 and 1999 — the Church's doctrine, Lutheran doctrine, or each side's understanding of the other's language?</li>
+      <li>Luther kept private confession, and Melanchthon's <em>Apology</em> calls absolution a sacrament. Where does the essential boundary fall between that and the Catholic sacrament of Penance?</li>
+      <li>What must a Catholic believe about the Eucharist as dogma: the substantial change, the word "transubstantiation", or both?</li>
+      <li>Is Luther's "sacramental union" a philosophical difference from transubstantiation, or a different claim about Christ?</li>
+      <li>Trent calls the Mass a true propitiatory sacrifice; Luther called the papal Mass an abomination. How does Catholic theology distinguish repeating Calvary from re-presenting it?</li>
+      <li>How does <em>Dei Verbum</em> 9–10 settle the <em>partim… partim</em> question?</li>
+      <li>Of Luther, Calvin and Zwingli on the Supper, which is closest to Catholic teaching, and why?</li>
+      <li>How does Catholic teaching on predestination differ from Calvin's double predestination — and how did the <em>De Auxiliis</em> controversy leave it?</li>
+      <li>Is O'Malley's objection to "Counter-Reformation" fair, or does Jedin's two-movement account capture something true?</li>
+      <li>How should the Church today regard the Roman Inquisition and the Index, in the light of <em>Dignitatis Humanae</em> and the 2000 purification of memory?</li>
+      <li>Both Rome and the Reformers executed people for heresy. How does a Catholic discuss that shared history without whitewashing or anachronism?</li>
+      <li>How should the polemical tone of the 1582 Rheims annotations be weighed against their fidelity to the Vulgate and the Fathers?</li>
+      <li>After Lund in 2016, is Luther "rehabilitated" in any sense — or how does the Church distinguish admiring his insights from rejecting his formal errors?</li>
+      <li>What is the single deepest unresolved obstacle between Rome and the churches of the Reformation today?</li>
+    </ol>
+
+    <p class="back"><a href="#sources">Next: sources →</a></p>
+  </section>
+
+  <!-- ============ SOURCES ============ -->
+  <section id="sources">
+    <p class="eyebrow">Method</p>
+  <h2>Sources, and how this was checked</h2>
+    <p>This course was built from a research master prepared for Mark, which was itself checked against the primary documents. Where the research softened or dropped a claim — Luther on the Immaculate Conception, an unverified quotation attributed to Cardinal Kasper — this course does the same.</p>
+
+    <h3>Primary</h3>
+    <ul style="max-width:66ch">
+      <li>Luther: the Ninety-Five Theses (1517); <em>To the Christian Nobility</em>, <em>On the Babylonian Captivity</em>, <em>On Christian Liberty</em> (all 1520); the Small and Large Catechisms; <em>On Monastic Vows</em> (1521); <em>Against the Heavenly Prophets</em> (1525).</li>
+      <li>Documents: <em>Exsurge Domine</em> (1520); <em>Decet Romanum Pontificem</em> (1521); the Augsburg Confession (1530); the Smalcald Articles (1537); the Formula of Concord (1577).</li>
+      <li>Calvin: the <em>Institutes</em> (1536–1559), especially III.21 and IV.17.</li>
+      <li>Trent: the decrees, in Denzinger's <em>Enchiridion</em> — <strong>older numbering</strong> (the Deferrari translation): Sessions 4–7, 13–14, 21–25, i.e. Dz 783–993.</li>
+    </ul>
+
+    <h3>Secondary, for the arguments</h3>
+    <ul style="max-width:66ch">
+      <li>Eamon Duffy, <em>The Stripping of the Altars</em> (1992).</li>
+      <li>Hubert Jedin, <em>A History of the Council of Trent</em>.</li>
+      <li>John W. O'Malley, <em>Trent and All That</em> (2000); <em>The First Jesuits</em> (1993).</li>
+      <li>Heiko Oberman on Luther's early development; Erwin Iserloh on the theses.</li>
+      <li>The 1999 Joint Declaration on the Doctrine of Justification, and the Lund commemoration (2016).</li>
+    </ul>
+
+    <p class="tag" style="margin-top:1.6rem">Where this course reaches a judgement, it names it as one. The theology is left for Father John; the dates are not.</p>
+
+    <p class="back"><a href="#s1">Back to the beginning ↑</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p style="margin:0 0 .5rem">Birthing Awareness Publishing · 1582rheims.com</p>
+  <p style="margin:0">© 2026 Mark Mann-Harris. A course for study; the documents quoted are in the public domain or cited by reference.</p>
+</footer>
+
+</body>
+</html>
