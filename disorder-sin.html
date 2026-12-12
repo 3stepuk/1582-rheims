@@ -1208,6 +1208,7 @@
             state.showResumeBanner = false;
             saveState();
             render();
+            setHash();
             window.scrollTo({ top: 0, behavior: 'smooth' });
           };
         });
@@ -1249,6 +1250,7 @@
               state.activeUnitId = DOC.units[idx - 1].id;
               saveState();
               render();
+              setHash();
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }
           };
@@ -1312,6 +1314,7 @@
             };
             try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
             render();
+            setHash();
             window.scrollTo({ top: 0, behavior: 'smooth' });
           };
         }
@@ -1323,6 +1326,7 @@
               state.activeUnitId = DOC.units[idx + 1].id;
               saveState();
               render();
+              setHash();
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }
           };
@@ -1334,6 +1338,7 @@
           state.view = btn.getAttribute('data-view');
           saveState();
           render();
+          setHash();
           window.scrollTo({ top: 0, behavior: 'smooth' });
         };
       });
@@ -1343,15 +1348,64 @@
         state.showResumeBanner = false;
         saveState();
         render();
+        setHash();
       };
 
+      // ---- deep links (hash) + arrow-key navigation ----
+      var VIEWS = ['study','check','notes','weights','flagged'];
+      function hashForState() {
+        return '#/' + state.view + (state.view === 'study' ? '/' + state.activeUnitId : '');
+      }
+      function setHash() {
+        var h = hashForState();
+        if (location.hash !== h) { try { location.hash = h; } catch (e) {} }
+      }
+      function applyHash() {
+        var raw = (location.hash || '').replace(/^#\/?/, '');
+        if (!raw) return false;
+        var parts = raw.split('/');
+        var view = parts[0], unit = parts[1];
+        if (VIEWS.indexOf(view) === -1) return false;
+        var changed = false;
+        if (state.view !== view) { state.view = view; changed = true; }
+        if (view === 'study' && unit && DOC.units.some(function(u) { return u.id === unit; })) {
+          if (state.activeUnitId !== unit) { state.activeUnitId = unit; changed = true; }
+        }
+        return changed;
+      }
+      window.addEventListener('hashchange', function() {
+        if (applyHash()) {
+          state.showResumeBanner = false;
+          saveState(); render();
+          window.scrollTo({ top: 0, behavior: 'auto' });
+        }
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
+        var t = e.target || {};
+        if (t.tagName && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) return;
+        if (state.view !== 'study') return;
+        var idx = DOC.units.findIndex(function(u) { return u.id === state.activeUnitId; });
+        var to = null;
+        if (e.key === 'ArrowRight' && idx < DOC.units.length - 1) to = idx + 1;
+        else if (e.key === 'ArrowLeft' && idx > 0) to = idx - 1;
+        if (to === null) return;
+        e.preventDefault();
+        state.activeUnitId = DOC.units[to].id;
+        state.showResumeBanner = false;
+        saveState(); render(); setHash();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      var hadHash = applyHash();   // honour a #/view/unit deep link on first load
       render();
       var savedY = state.scrollPositions && state.scrollPositions[currentScrollKey()];
-      if (typeof savedY === 'number' && savedY > 20) {
+      if (!hadHash && typeof savedY === 'number' && savedY > 20) {
         requestAnimationFrame(function() {
           window.scrollTo({ top: savedY, behavior: 'auto' });
         });
       }
+      if (!location.hash) { try { history.replaceState(null, '', hashForState()); } catch (e) {} }
     })();
   </script>
 <footer class="site-footer">
